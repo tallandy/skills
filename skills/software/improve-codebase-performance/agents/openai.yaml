@@ -1,7 +1,7 @@
 interface:
-    display_name: 'Remove Dead Code'
-    short_description: 'Prove and safely remove unreachable or unused code'
-    default_prompt: 'Use $dead-code-removal to identify and remove high-confidence dead code in this repository without changing behaviour or unrelated code.'
+    display_name: 'Improve Codebase Performance'
+    short_description: 'Measure, fix and verify one performance bottleneck'
+    default_prompt: 'Use $improve-codebase-performance to find and fix the measured bottleneck in the operation I name, without changing behaviour.'
 
 policy:
     allow_implicit_invocation: false
